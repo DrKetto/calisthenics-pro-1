@@ -85,7 +85,7 @@ src/
 - View and manage customers
 - Receive feedback from customers
 
-### Customer
+### Athlete
 - View assigned workouts
 - Complete workout sessions with guided timer
 - Track progress (sets completed, rest periods)
