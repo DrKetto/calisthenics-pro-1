@@ -1,0 +1,32 @@
+// icons/index.ts
+
+export { IconHome } from './IconHome';
+export { IconDumbbell } from './IconDumbbell';
+export { IconClipboard } from './IconClipboard';
+export { IconUsers } from './IconUsers';
+export { IconCalendar } from './IconCalendar';
+export { IconPlay } from './IconPlay';
+export { IconHistory } from './IconHistory';
+export { IconActivity } from './IconActivity';
+export { IconAlertCircle } from './IconAlertCircle';
+export { IconChat } from './IconChat';
+export { IconLogout } from './IconLogout';
+export { IconMenu } from './IconMenu';
+export { IconX } from './IconX';
+export { IconChevronLeft } from './IconChevronLeft';
+export { IconChevronRight } from './IconChevronRight';
+export { IconUser } from './IconUser';
+export { IconSettings } from './IconSettings';
+export { IconPlus } from './IconPlus';
+export { IconCheck } from './IconCheck';
+export { IconTrash } from './IconTrash';
+export { IconEdit } from './IconEdit';
+export { IconSearch } from './IconSearch';
+export { IconFilter } from './IconFilter';
+export { IconChevronUp } from './IconChevronUp';
+export { IconChevronDown } from './IconChevronDown';
+export { IconClock } from './IconClock';
+export { IconMail } from './IconMail';
+export { IconTarget } from './IconTarget';
+export { IconScale } from './IconScale';
+export { IconShield } from './IconShield';
